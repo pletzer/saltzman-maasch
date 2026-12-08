@@ -1,0 +1,8 @@
+joint robust 0 cost=0.4937 d18O=0.800 CO2=0.707 test=0.238
+joint robust 1 cost=0.5617 d18O=0.782 CO2=0.656 test=0.104
+joint robust 2 cost=0.5003 d18O=0.797 CO2=0.702 test=0.236
+joint robust 3 cost=0.5233 d18O=0.809 CO2=0.668 test=0.224
+joint robust 4 cost=0.5029 d18O=0.760 CO2=0.737 test=0.384
+joint robust 5 cost=0.5517 d18O=0.744 CO2=0.705 test=0.317
+joint robust 6 cost=0.5359 d18O=0.798 CO2=0.666 test=0.187
+joint robust 7 cost=0.4810 d18O=0.812 CO2=0.707 test=0.199

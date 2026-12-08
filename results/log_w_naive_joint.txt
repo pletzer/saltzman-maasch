@@ -1,0 +1,8 @@
+joint naive 0 cost=0.4431 d18O=0.791 CO2=0.765 test=0.330
+joint naive 1 cost=0.5230 d18O=0.774 CO2=0.703 test=0.422
+joint naive 2 cost=0.5129 d18O=0.759 CO2=0.729 test=0.472
+joint naive 3 cost=1.1894 d18O=0.530 CO2=0.281 test=0.373
+joint naive 4 cost=0.4682 d18O=0.793 CO2=0.738 test=0.294
+joint naive 5 cost=0.4510 d18O=0.787 CO2=0.762 test=0.331
+joint naive 6 cost=0.5064 d18O=0.737 CO2=0.757 test=0.225
+joint naive 7 cost=0.4754 d18O=0.774 CO2=0.751 test=0.412

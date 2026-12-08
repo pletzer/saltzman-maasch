@@ -1,0 +1,8 @@
+d18O naive 0 cost=0.2214 d18O=0.779 CO2=0.495 test=0.153
+d18O naive 1 cost=0.1710 d18O=0.829 CO2=0.603 test=0.230
+d18O naive 2 cost=0.1702 d18O=0.830 CO2=0.511 test=0.228
+d18O naive 3 cost=0.1714 d18O=0.829 CO2=0.566 test=0.450
+d18O naive 4 cost=0.1777 d18O=0.822 CO2=0.639 test=0.587
+d18O naive 5 cost=0.1877 d18O=0.812 CO2=0.387 test=0.311
+d18O naive 6 cost=0.1784 d18O=0.822 CO2=0.661 test=0.326
+d18O naive 7 cost=0.1829 d18O=0.817 CO2=0.633 test=0.239

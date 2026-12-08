@@ -1,0 +1,8 @@
+d18O robust 0 cost=0.1865 d18O=0.813 CO2=0.579 test=0.337
+d18O robust 1 cost=0.1738 d18O=0.826 CO2=0.599 test=0.182
+d18O robust 2 cost=0.1709 d18O=0.829 CO2=0.549 test=0.182
+d18O robust 3 cost=0.1973 d18O=0.803 CO2=0.528 test=0.432
+d18O robust 4 cost=0.1797 d18O=0.820 CO2=0.691 test=0.264
+d18O robust 5 cost=0.1709 d18O=0.829 CO2=0.550 test=0.184
+d18O robust 6 cost=0.1713 d18O=0.829 CO2=0.519 test=0.223
+d18O robust 7 cost=0.1695 d18O=0.830 CO2=0.494 test=0.238
